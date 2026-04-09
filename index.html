@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Doações Igreja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Quadro de Doações</h1>
+        <a href="cadastro.html" class="btn-navegacao">＋ Registrar Saída</a>
+    </header>
+<br>
+    <main class="container">
+    <section class="secao-lista-compacta">
+        <div class="lista-header">
+            <h2>Resumo de Saídas (Mês Atual)</h2>
+            <span id="contador-mes" class="badge">0 registros</span>
+        </div>
+        
+        <div class="tabela-wrapper">
+            <table class="tabela-simples">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Responsável</th>
+                        <th>Tipo</th>
+                        <th>Destino</th>
+                    </tr>
+                </thead>
+                <tbody id="corpo-lista-compacta">
+                    </tbody>
+            </table>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="quadro-visualizacao">
+        <h2>Última Doação</h2>
+        <div id="lista-doacoes" class="grid-registros">
+            <p class="loading-msg">Carregando doações...</p>
+        </div>
+    </section>
+</main>
+
+    <script src="index.js"></script>
+</body>
+</html>

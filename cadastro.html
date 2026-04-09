@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Doações</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Saídas</h1>
+        <a href="index.html" class="btn-navegacao">← Voltar ao Quadro</a>
+    </header>
+
+    <main class="container">
+        <section class="container-form">
+            <h2>Registrar Nova Doação</h2>
+            
+            <form id="form-doacao">
+                <div class="form-group">
+                    <label for="responsavel">Quem está realizando a entrega?</label>
+                    <select id="responsavel" name="responsavel" required>
+                        <option value="" disabled selected>Selecione o nome...</option>
+                        <option value="Fernanda">Fernanda</option>
+                        <option value="Vitor Hugo">Vitor Hugo</option>
+                        <option value="Roberta">Roberta</option>
+                        <option value="Ana luz">Ana luz</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo">Tipo de Doação:</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="" disabled selected>Selecione o tipo...</option>
+                        <option value="Roupas">Roupas</option>
+                        <option value="Livros">Livros</option>
+                        <option value="Alimentos">Alimentos</option>
+                        <option value="Brinquedos">Brinquedos</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="destino">Destino (Entidade / Local):</label>
+                    <input type="text" id="destino" name="destino" placeholder="Ex: Colégio Tal ou Abrigo X" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dataHora">Data e Horário da Saída:</label>
+                    <input type="datetime-local" id="dataHora" name="dataHora" required>
+                    <small>Horário preenchido automaticamente, altere se necessário.</small>
+                </div>
+
+                <button type="submit" id="btn-cadastrar" class="btn-enviar">Finalizar Registro</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>
