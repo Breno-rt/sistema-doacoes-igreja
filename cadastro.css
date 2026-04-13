@@ -31,7 +31,7 @@ header {
 
 /* Botão de Voltar igual ao botão de Registro da Home */
 .btn-navegacao {
-    background: var(--secondary); /* Cor neutra para voltar */
+    background: var(--secondary); 
     color: white;
     text-decoration: none;
     padding: 10px 20px;

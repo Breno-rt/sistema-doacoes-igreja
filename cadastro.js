@@ -21,11 +21,11 @@ const manipularEnvio = (e) => {
     btn.innerText = "Enviando para a nuvem...";
     btn.disabled = true;
 
-    // CAPTURA CORRIGIDA: Agora pegamos o valor direto do SELECT pelo ID
+    // CAPTURA CORRIGIDA: valor direto do SELECT pelo ID
     const dados = {
         data: document.getElementById('dataHora').value,
         responsavel: document.getElementById('responsavel').value,
-        tipo: document.getElementById('tipo').value, // <-- CORREÇÃO AQUI
+        tipo: document.getElementById('tipo').value, 
         destino: document.getElementById('destino').value
     };
 

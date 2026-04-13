@@ -15,7 +15,7 @@ async function buscarDoacoes() {
 
         const dados = await resposta.json();
 
-        // Limpa tudo antes de preencher
+        // Limpar tudo antes de preencher
         listaCards.innerHTML = '';
         if (corpoTabela) corpoTabela.innerHTML = '';
 
@@ -24,7 +24,7 @@ async function buscarDoacoes() {
             return;
         }
 
-        // --- LÓGICA DE FILTRO DO MÊS ATUAL ---
+        //  LÓGICA DE FILTRO DO MÊS ATUAL 
         const agora = new Date();
         const mesAtual = agora.getMonth();
         const anoAtual = agora.getFullYear();
@@ -39,7 +39,7 @@ async function buscarDoacoes() {
             contadorMes.innerText = `${doacoesDoMes.length} remessas em ${agora.toLocaleDateString('pt-BR', {month: 'long'})}`;
         }
 
-        // --- 1. PREENCHER A TABELA (Resumo do Mês) ---
+        //  1. PREENCHER A TABELA 
         [...doacoesDoMes].reverse().forEach(doacao => {
             const dataObj = new Date(doacao.data);
             const dataCurta = dataObj.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
@@ -56,7 +56,7 @@ async function buscarDoacoes() {
             }
         });
 
-        // --- 2. MOSTRAR APENAS A ÚLTIMA DOAÇÃO (Card de Destaque) ---
+        //  2. MOSTRAR APENAS A ÚLTIMA DOAÇÃO ( usar um Card de Destaque) 
         // Pegamos o último item do array (o mais recente da planilha)
         const ultimaDoacao = dados[dados.length - 1];
 
@@ -66,7 +66,6 @@ async function buscarDoacoes() {
                              dataObj.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 
         const card = document.createElement('article');
-        // Adicionei a classe 'destaque' para podermos estilizar diferente no CSS
         card.className = 'card-registro destaque'; 
         card.innerHTML = `
             <div class="card-header">
@@ -79,7 +78,7 @@ async function buscarDoacoes() {
             </div>
         `;
         
-        // Inserimos apenas esse card único
+        // card único
         listaCards.appendChild(card);
 
     } catch (erro) {
